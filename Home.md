@@ -14,7 +14,7 @@ ____
 The following wiki pages are available:  
 
   - [lms-bash](https://github.com/JayWheeler/lms-bash/wiki/lms-bash) - An overview of the **lms-bash** libraries.  
-  - [Docker Tags](https://github.com/JayWheeler/lms-bash/wiki/DockerTags) - How to understand the Docker Tags.  
+  - [Docker Tags](https://github.com/JayWheeler/lms-bash/wiki/DockerTags) - Understanding the _Docker Tags_.  
   - [docker image](https://hub.docker.com/r/jaywheeler/lms-bash/) - Pre-built docker images.  
   - [GitHub](https://github.com/JayWheeler/lms-bash) - Source for **lms-bash** libraries.  
 ____  
