@@ -8,7 +8,7 @@ Some of these scripts are ready for use, most are in a state of flux or re-desig
 
 ### Warning: These scripts are very UNSTABLE! 
 ____  
-As stable libraries are developed, they will be made available through the **EarthWalkSoftware/lms-bash** GitHub.
+As stable libraries are developed, they will be made available through the [EarthWalkSoftware/lms-bash]() GitHub repository.
  
 ____
 The following wiki pages are available:
