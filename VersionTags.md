@@ -25,7 +25,7 @@ The following table shows the relationship between the **GitHub** branches / tag
   <tbody>
     <tr>
       <td>master</td>
-      <td>0.2.1</td>
+      <td>N/A</td>
       <td>0.2.1</th>
     </tr>
     <tr>
