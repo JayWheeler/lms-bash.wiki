@@ -1,28 +1,28 @@
-### JayWheeler/lms-bash
+### JayWheeler/lms-bash  
 
 The [Linux Management Scripts](https://github.com/JayWheeler/lms-bash) library is a collection of inter-dependent scripts designed to make writing simple _bash_ scripts easier by providing a common code-base.
 
 These scripts are designed for my personal use.  **Your mileage may vary... a lot!**  
 
-Some of these scripts are ready for use, most are in a state of flux or re-design, and will be polished as time permits.
+Some of these scripts are ready for use, most are in a state of flux or re-design, and will be polished as time permits.  
 
 ### Warning: These scripts are very UNSTABLE! 
 ____  
-As stable libraries are developed, they will be made available through the [EarthWalkSoftware/lms-bash]() GitHub repository.
+As stable libraries are developed, they will be made available through the [EarthWalkSoftware/lms-bash](https://github.com/EarthWalkSoftware/lms-bash) GitHub repository.  
  
 ____
-The following wiki pages are available:
+The following wiki pages are available:  
 
-  - [lms-bash](https://github.com/JayWheeler/lms-bash/wiki/lms-bash) - An overview of the **lms-bash** libraries.
-  - [Docker Tags](https://github.com/JayWheeler/lms-bash/wiki/DockerTags) - How to understand the Docker Tags.
-  - [docker image](https://hub.docker.com/r/jaywheeler/lms-bash/) - Pre-built docker images.
-  - [GitHub](https://github.com/JayWheeler/lms-bash) - Source for **lms-bash** libraries.
-____
+  - [lms-bash](https://github.com/JayWheeler/lms-bash/wiki/lms-bash) - An overview of the **lms-bash** libraries.  
+  - [Docker Tags](https://github.com/JayWheeler/lms-bash/wiki/DockerTags) - How to understand the Docker Tags.  
+  - [docker image](https://hub.docker.com/r/jaywheeler/lms-bash/) - Pre-built docker images.  
+  - [GitHub](https://github.com/JayWheeler/lms-bash) - Source for **lms-bash** libraries.  
+____  
 
-**External Links**:
+**External Links**:  
 
   - [EarthWalk Software Wiki](https://github.com/EarthWalkSoftware/earthwalksoftware.github.io/wiki)  
-____
+____  
 
 
 
