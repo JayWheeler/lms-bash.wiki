@@ -1,6 +1,6 @@
-### JayWheeler/lms-bash  
+## [JayWheeler/lms-bash](https://github.com/JayWheeler/lms-bash)  
 
-The [Linux Management Scripts](https://github.com/JayWheeler/lms-bash) library is a collection of inter-dependent scripts designed to make writing simple _bash_ scripts easier by providing a common code-base.
+The [Linux Management Scripts for Bash](https://github.com/JayWheeler/lms-bash) is a collection of inter-dependent scripts designed to make writing simple _bash_ scripts easier by providing a common code-base.
 
 These scripts are designed for my personal use.  **Your mileage may vary... a lot!**  
 
