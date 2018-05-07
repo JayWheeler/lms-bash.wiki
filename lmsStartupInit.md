@@ -24,7 +24,6 @@ ____
   <dl>
     <dt>lmsscr_Version</dt>
       <dd>string representing the current script version</dd>
-    <br>
     <dt>xmlErrorCodes</dt>
       <dd>path to the errorCode.xml file</dd>
   </dl>
@@ -37,8 +36,8 @@ ____
 <ul>
   <dl>
     <dt>lmsResult</dt>
-      <dd>0 = no errors</dd>
-      <dd>non-zero = error code</dd>
+      <dd>0 = no errors<br>
+          non-zero = error code</dd>
   </dl>
 </ul>  
 
