@@ -1,19 +1,18 @@
 **lmsCli**  
-____  
 
 The **lmsCli** script contains a functions to assist in processing command-line-input, including parameter look-up and validation.
 ____  
 **Contents**  
 
-- [lmsCliAdd](https://github.com/JayWheeler/lms-bash/wiki/lmsCliAdd) - Add input parameter name and (optional) value.  
-- [lmsCliApply](https://github.com/JayWheeler/lms-bash/wiki/lmsCliApply) - Apply the pending input parameter tables.  
-
-- [lmsCliCheck](https://github.com/JayWheeler/lms-bash/wiki/lmsCliCheck) - Check input parameter name and value.  
-- [lmsCliCmndNew](https://github.com/JayWheeler/lms-bash/wiki/lmsCliCmndNew) - Create a new command entry and node.  
-- [lmsCliCmndValid](https://github.com/JayWheeler/lms-bash/wiki/lmsCliCmndValid) - Returns 0 if the command is valid, 1 if not.  
-- [lmsCliLookup](https://github.com/JayWheeler/lms-bash/wiki/lmsCliLookup) - Lookup the parameter and set the option name.  
-- [lmsCliParse](https://github.com/JayWheeler/lms-bash/wiki/lmsCliParse) - Parses cli parameters into parameter tables.  
-- [lmsCliSplit](https://github.com/JayWheeler/lms-bash/wiki/lmsCliSplit) - Splits the parameter string into name and value.  
-- [lmsCliValid](https://github.com/JayWheeler/lms-bash/wiki/lmsCliValid) - Returns 0 if the parameter name is valid, 1 if not.  
-
+<ul>
+  <li><a href="https://github.com/JayWheeler/lms-bash/wiki/lmsCliAdd">lmsCliAdd</a> - Add input parameter name and (optional) value.
+  <li><a href="https://github.com/JayWheeler/lms-bash/wiki/lmsCliApply">lmsCliApply</a> - Apply the pending input parameter tables.
+  <li><a href="https://github.com/JayWheeler/lms-bash/wiki/lmsCliCheck">lmsCliCheck</a> - Check input parameter name and value.
+  <li><a href="https://github.com/JayWheeler/lms-bash/wiki/lmsCliCmndNew">lmsCliCmndNew</a> - Create a new command entry and node.
+  <li><a href="https://github.com/JayWheeler/lms-bash/wiki/lmsCliCmndValid">lmsCliCmndValid</a> - Returns 0 if the command is valid, 1 if not.
+  <li><a href="https://github.com/JayWheeler/lms-bash/wiki/lmsCliLookup">lmsCliLookup</a> - Lookup the parameter and set the option name.  
+  <li><a href="https://github.com/JayWheeler/lms-bash/wiki/lmsCliParse">lmsCliParse</a> - Parses cli parameters into parameter tables.  
+  <li><a href="https://github.com/JayWheeler/lms-bash/wiki/lmsCliSplit">lmsCliSplit</a> - Splits the parameter string into name and value.  
+  <li><a href="https://github.com/JayWheeler/lms-bash/wiki/lmsCliValid">lmsCliValid</a> - Returns 0 if the parameter name is valid, 1 if not.  
+</ul>
 ____  
