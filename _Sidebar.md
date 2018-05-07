@@ -7,6 +7,7 @@ ____
 ____
 [Library Dictionary](https://github.com/JayWheeler/lms-bash/wiki/LibDict)  
 - [lmsCli](https://github.com/JayWheeler/lms-bash/wiki/lmsCli)  
-  + [lmsCliAdd](https://github.com/JayWheeler/lms-bash/wiki/lmsCli)  
+  + [lmsCliAdd](https://github.com/JayWheeler/lms-bash/wiki/lmsCliAdd)  
+  + [lmsCliApply](https://github.com/JayWheeler/lms-bash/wiki/lmsCliApply)  
 
 ____  
