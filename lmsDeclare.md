@@ -5,8 +5,8 @@ ____
 **Contents**  
 
 <ul>
-  <li><a href="https://github.com/JayWheeler/lms-bash/wiki/lmsDeclareAdd">lmsDeclareArray</a><b> - Creates a global array variable.</b>
-  <li><a href="https://github.com/JayWheeler/lms-bash/wiki/lmsDeclareAddEl">lmsDeclareArrayEl</a><b> - Adds an element to a (global) associative array variable.</b>
+  <li><a href="https://github.com/JayWheeler/lms-bash/wiki/lmsDeclareArray">lmsDeclareArray</a><b> - Creates a global array variable.</b>
+  <li><a href="https://github.com/JayWheeler/lms-bash/wiki/lmsDeclareArraydEl">lmsDeclareArrayEl</a><b> - Adds an element to a (global) associative array variable.</b>
   <li><a href="https://github.com/JayWheeler/lms-bash/wiki/lmsDeclareAssoc">lmsDeclareAssoc</a><b> - Creates a global associative array variable.</b>
   <li><a href="https://github.com/JayWheeler/lms-bash/wiki/lmsDeclareInt">lmsDeclareInt</a><b> - Creates a global integer variable and sets it's value.</b>
   <li><a href="https://github.com/JayWheeler/lms-bash/wiki/lmsDeclarePwd">lmsDeclarePwd</a><b> - Creates a global string password variable and sets it's value.</b>
