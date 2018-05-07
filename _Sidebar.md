@@ -20,5 +20,16 @@ ____
   + [lmsClinNext](https://github.com/JayWheeler/lms-bash/wiki/lmsClinNext)  
   + [lmsClinReset](https://github.com/JayWheeler/lms-bash/wiki/lmsClinReset)  
   + [lmsClinValid](https://github.com/JayWheeler/lms-bash/wiki/lmsClinValid)  
+- [lmsDeclare](https://github.com/JayWheeler/lms-bash/wiki/lmsDeclare)  
+  + [lmsDeclareArray](https://github.com/JayWheeler/lms-bash/wiki/lmsDeclareArray)  
+  + [lmsDeclareArrayEl](https://github.com/JayWheeler/lms-bash/wiki/lmsDeclareArrayEl)  
+  + [lmsDeclareAssoc](https://github.com/JayWheeler/lms-bash/wiki/lmsDeclareAssoc)  
+  + [lmsDeclareInt](https://github.com/JayWheeler/lms-bash/wiki/lmsDeclareInt)  
+  + [lmsDeclarePwd](https://github.com/JayWheeler/lms-bash/wiki/lmsDeclarePwd)  
+  + [lmsDeclareNs](https://github.com/JayWheeler/lms-bash/wiki/lmsDeclareNs)  
+  + [lmsDeclareSet](https://github.com/JayWheeler/lms-bash/wiki/lmsDeclareSet)  
+  + [lmsDeclareStr](https://github.com/JayWheeler/lms-bash/wiki/lmsDeclareStr)  
+- [lmsStartup](https://github.com/JayWheeler/lms-bash/wiki/lmsStartup)  
+  + [lmsStartupInit](https://github.com/JayWheeler/lms-bash/wiki/lmsStartupInit)  
 
 ____  
