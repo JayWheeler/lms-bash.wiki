@@ -47,7 +47,7 @@ ____
     [[ $? -eq 0 ]] ||
      {
         local errorCode=$?
-        echo "CmndNew failed ($errorCode)."
+        echo "lmsCmndNew failed ($errorCode)."
         exit $errorCode
      }
 

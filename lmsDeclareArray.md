@@ -47,7 +47,7 @@ ____
     [[ $? -eq 0 ]] ||
      {
         local errorCode=$?
-        echo "DeclareArray failed ($errorCode)."
+        echo "lmsDeclareArray failed ($errorCode)."
         exit $errorCode
      }
 

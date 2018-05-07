@@ -1,6 +1,6 @@
 **lmsDeclare**  
 
-The **lmsDeclare** script contains a functions to allocate dynamic variables.
+The **lmsDeclare** script contains a functions to allocate and manage dynamic arrays.
 ____  
 **Contents**  
 

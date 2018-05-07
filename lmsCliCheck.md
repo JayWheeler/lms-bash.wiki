@@ -49,7 +49,7 @@ ____
     [[ $? -eq 0 ]] ||
      {
         local errorCode=$?
-        echo "CliCheck failed ($errorCode)."
+        echo "lmsCliCheck failed ($errorCode)."
         exit $errorCode
      }
 

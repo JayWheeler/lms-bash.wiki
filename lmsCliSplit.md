@@ -47,7 +47,7 @@ ____
     [[ $? -eq 0 ]] ||
      {
         local errorCode=$?
-        echo "CliSplit failed ($errorCode)."
+        echo "lmsCliSplit failed ($errorCode)."
         exit $errorCode
      }
 

@@ -47,7 +47,7 @@ ____
     [[ $? -eq 0 ]] ||
      {
         local errorCode=$?
-        echo "CliAdd failed ($errorCode)."
+        echo "lmsClinReset failed ($errorCode)."
         exit $errorCode
      }
 

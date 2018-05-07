@@ -47,7 +47,7 @@ ____
     [[ $? -eq 0 ]] ||
      {
         local errorCode=$?
-        echo "CliValid failed ($errorCode)."
+        echo "lmsCliValid failed ($errorCode)."
         exit $errorCode
      }
 

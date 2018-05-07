@@ -52,7 +52,7 @@ ____
     [[ $? -eq 0 ]] ||
      {
         local errorCode=$?
-        echo "StartupInit failed ($errorCode)."
+        echo "lmsStartupInit failed ($errorCode)."
         exit $errorCode
      }
      
