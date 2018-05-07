@@ -12,8 +12,12 @@ LMS Bash Library Dictionary
     <td>Command-line-input processing</td>
   <tr>
   <tr>
-    <td><a href="https://github.com/JayWheeler/lms-bash/wiki/lmsCli">lmsCliNode</a></td>
+    <td><a href="https://github.com/JayWheeler/lms-bash/wiki/lmsCliNode">lmsCliNode</a></td>
     <td>Command line input data node</td>
+  <tr>
+  <tr>
+    <td><a href="https://github.com/JayWheeler/lms-bash/wiki/lmsDeclare">lmsDeclare</a></td>
+    <td>Dynamic global data declarations</td>
   <tr>
   <tr>
     <td><a href="https://github.com/JayWheeler/lms-bash/wiki/lmsStartup">lmsStartup</a></td>
