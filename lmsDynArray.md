@@ -8,8 +8,8 @@ ____
   <li><a href="https://github.com/JayWheeler/lms-bash/wiki/lmsDynaActive">lmsDynaActive</a><b> - Return the current number of registered arrays.</b></li>
   <li><a href="https://github.com/JayWheeler/lms-bash/wiki/lmsDynaAdd">lmsDynaAdd</a><b> - Insert at the end of the array or the specified key.</b></li>
   <li><a href="https://github.com/JayWheeler/lms-bash/wiki/lmsDynaCount">lmsDynaCount</a><b> - Get a count of the number of elements in the array.</b></li>
-  <li><a href="https://github.com/JayWheeler/lms-bash/wiki/lmsDynaDeleteAt">lmsDynaDeleteAt</a><b> - Delete the value stored at a specific index eg. ${array[0]} or ${array[field]}.</b></li>
-  <li><a href="https://github.com/JayWheeler/lms-bash/wiki/lmsDynaFind">lmsDynaFind</a><b> - Search for requested value and return it's index, if found.</b></li>
+  <li><a href="https://github.com/JayWheeler/lms-bash/wiki/lmsDynaDeleteAt">lmsDynaDeleteAt</a><b> - Delete the value stored at a specific index.</b></li>
+  <li><a href="https://github.com/JayWheeler/lms-bash/wiki/lmsDynaFind">lmsDynaFind</a><b> - Search for requested value and return it's index.</b></li>
   <li><a href="https://github.com/JayWheeler/lms-bash/wiki/lmsDynaGet">lmsDynaGet</a><b> - Get the dynaArray content.</b></li>
   <li><a href="https://github.com/JayWheeler/lms-bash/wiki/lmsDynaGetAt">lmsDynaGetAt</a><b> - Get the value stored at a specific index.</b></li>
   <li><a href="https://github.com/JayWheeler/lms-bash/wiki/lmsDynaNew">lmsDynaNew</a><b> - Create a new dynamic array.</b></li>
@@ -23,9 +23,9 @@ ____
   <br>
   
   <li><a href="https://github.com/JayWheeler/lms-bash/wiki/lmsDyna_Count">lmsDyna_Count</a><b> - Get a count of the number of elements in the array.</b></li>
-  <li><a href="https://github.com/JayWheeler/lms-bash/wiki/lmsDyna_DeleteAt">lmsDyna_DeleteAt</a><b> - Deletes the item at the specified Key, if it is valid.</b></li>
+  <li><a href="https://github.com/JayWheeler/lms-bash/wiki/lmsDyna_DeleteAt">lmsDyna_DeleteAt</a><b> - Deletes the item at the specified Key.</b></li>
   <li><a href="https://github.com/JayWheeler/lms-bash/wiki/lmsDyna_Find">lmsDyna_Find</a><b> - Search for requested value and return it's index.</b></li>
-  <li><a href="https://github.com/JayWheeler/lms-bash/wiki/lmsDyna_Get">lmsDyna_Get</a><b> - Get the dynaArray content (all of it).</b></li>
+  <li><a href="https://github.com/JayWheeler/lms-bash/wiki/lmsDyna_Get">lmsDyna_Get</a><b> - Get the dynaArray content.</b></li>
   <li><a href="https://github.com/JayWheeler/lms-bash/wiki/lmsDyna_GetAt">lmsDyna_GetAt</a><b> - Get the value stored at a specific index.</b></li>
   <li><a href="https://github.com/JayWheeler/lms-bash/wiki/lmsDyna_KeyExists">lmsDyna_KeyExists</a><b> - Returns 1 if the Key is valid, 0 if not.</b></li>
   <li><a href="https://github.com/JayWheeler/lms-bash/wiki/lmsDyna_Keys">lmsDyna_Keys</a><b> - Get the keys as a list from the specified array.</b></li>
