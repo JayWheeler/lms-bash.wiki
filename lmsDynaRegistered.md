@@ -3,7 +3,7 @@ ____
 
 <dl>
   <dt>lmsDynaRegistered</dt>
-    <dd>Checks that the array name is a registered array.</dd>
+    <dd>Makes the specified array the currentArray and restores working variables.</dd>
 </dl>  
 
 ____  
@@ -13,7 +13,7 @@ ____
     lmsDynaRegistered name  
 
 <ul>
-  Checks that the array name is a registered array.
+  Makes the specified array the currentArray and restores working variables.
 </ul>  
   
 ____  
@@ -52,7 +52,7 @@ ____
      }
 
 
-The script above will return 0 if _testArray_ is registered, 1 if not.  
+If _testArray_ is registered, the script above will make _testArray_ the current array, restore working values for _testArray_, and return 0, returns 1 if not registered.  
 
 ____  
 
