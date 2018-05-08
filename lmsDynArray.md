@@ -12,10 +12,10 @@ ____
   <li><a href="https://github.com/JayWheeler/lms-bash/wiki/lmsDynaFind">lmsDynaFind</a><b> - Search for requested value and return it's index.</b></li>
   <li><a href="https://github.com/JayWheeler/lms-bash/wiki/lmsDynaGet">lmsDynaGet</a><b> - Get the dynaArray content.</b></li>
   <li><a href="https://github.com/JayWheeler/lms-bash/wiki/lmsDynaGetAt">lmsDynaGetAt</a><b> - Get the value stored at a specific index.</b></li>
-  <li><a href="https://github.com/JayWheeler/lms-bash/wiki/lmsDynaNew">lmsDynaNew</a><b> - Create a new dynamic array.</b></li>
   <li><a href="https://github.com/JayWheeler/lms-bash/wiki/lmsDynaKeyExists">lmsDynaKeyExists</a><b> - Returns 0 if the Key is valid, non-zero if not.</b></li>
   <li><a href="https://github.com/JayWheeler/lms-bash/wiki/lmsDynaKeys">lmsDynaKeys</a><b> - Get the keys as a list from the specified array</b></li>
-  <li><a href="https://github.com/JayWheeler/lms-bash/wiki/lmsDynaRegistered">lmsDynaRegistered</a><b> - Validate the passed parameter.</b></li>
+  <li><a href="https://github.com/JayWheeler/lms-bash/wiki/lmsDynaNew">lmsDynaNew</a><b> - Create a new dynamic array.</b></li>
+  <li><a href="https://github.com/JayWheeler/lms-bash/wiki/lmsDynaRegistered">lmsDynaRegistered</a><b> - Checks that the array name is a registered array.</b></li>
   <li><a href="https://github.com/JayWheeler/lms-bash/wiki/lmsDynaSetAt">lmsDynaSetAt</a><b> - Update an index by position.</b></li>
   <li><a href="https://github.com/JayWheeler/lms-bash/wiki/lmsDynaType">lmsDynaType</a><b> - Return the type of a registered array.</b></li>
   <li><a href="https://github.com/JayWheeler/lms-bash/wiki/lmsDynaUnset">lmsDynaUnset</a><b> - Unset all indexes and the array.</b></li>
