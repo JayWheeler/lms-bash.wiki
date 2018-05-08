@@ -1,4 +1,4 @@
-### lmsDyna_DeleteAt  
+### lmsDyna_DeleteAt - NOT READY FOR USE
 ____  
 
 <dl>

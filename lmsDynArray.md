@@ -15,7 +15,7 @@ ____
   <li><a href="https://github.com/JayWheeler/lms-bash/wiki/lmsDynaKeyExists">lmsDynaKeyExists</a><b> - Returns 0 if the Key is valid, non-zero if not.</b></li>
   <li><a href="https://github.com/JayWheeler/lms-bash/wiki/lmsDynaKeys">lmsDynaKeys</a><b> - Get the keys as a list from the specified array</b></li>
   <li><a href="https://github.com/JayWheeler/lms-bash/wiki/lmsDynaNew">lmsDynaNew</a><b> - Create a new dynamic array.</b></li>
-  <li><a href="https://github.com/JayWheeler/lms-bash/wiki/lmsDynaRegistered">lmsDynaRegistered</a><b> - Makes the specified array the currentArray and restores working variables.</b></li>
+  <li><a href="https://github.com/JayWheeler/lms-bash/wiki/lmsDynaRegistered">lmsDynaRegistered</a><b> - Switches currentArray and pointers.</b></li>
   <li><a href="https://github.com/JayWheeler/lms-bash/wiki/lmsDynaSetAt">lmsDynaSetAt</a><b> - Update an index by position.</b></li>
   <li><a href="https://github.com/JayWheeler/lms-bash/wiki/lmsDynaType">lmsDynaType</a><b> - Return the type of a registered array.</b></li>
   <li><a href="https://github.com/JayWheeler/lms-bash/wiki/lmsDynaUnset">lmsDynaUnset</a><b> - Unset all indexes and the array.</b></li>

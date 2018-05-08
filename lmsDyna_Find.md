@@ -63,7 +63,7 @@ ____
      }
 
 
-The script above will search the **currentArray** for the _value_ "testfile.dat" and returns the _key_ (index) of the value, then returns 0.  Returns non-zero if not found, or on error.
+The script above will search the **currentArray** for the _value_ "testfile.dat" and store the result in _key_, then returns 0.  Returns non-zero if not found, or upon an error.
 
 ____  
 
