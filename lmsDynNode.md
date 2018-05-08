@@ -1,6 +1,6 @@
 **lmsDynNode**  
 
-The **lmsDynNode** script contains a functions to implement and support dynamic array iteration.
+The **lmsDynNode** script contains functions to implement and support dynamic array iteration.
 ____  
 **Contents**  
 
