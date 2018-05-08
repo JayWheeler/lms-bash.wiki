@@ -10,6 +10,7 @@ ____
 - [lmsCliNode](https://github.com/JayWheeler/lms-bash/wiki/lmsCliNode)  
 - [lmsDeclare](https://github.com/JayWheeler/lms-bash/wiki/lmsDeclare)  
 - [lmsDynArray](https://github.com/JayWheeler/lms-bash/wiki/lmsDynArray)  
+- [lmsDynNode](https://github.com/JayWheeler/lms-bash/wiki/lmsDynNode)  
 - [lmsStartup](https://github.com/JayWheeler/lms-bash/wiki/lmsStartup)  
 
 ____  
