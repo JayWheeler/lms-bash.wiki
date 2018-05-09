@@ -32,6 +32,10 @@ LMS Bash Library Dictionary
     <td>String Functions</td>
   </tr>
   <tr>
+    <td><a href="https://github.com/JayWheeler/lms-bash/wiki/lmsUId">lmsUId</a></td>
+    <td>Unique Identifier Utilities</td>
+  </tr>
+  <tr>
     <td>&nbsp;</td>
     <td>&nbsp;</td>
   </tr>
