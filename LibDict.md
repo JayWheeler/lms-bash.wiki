@@ -25,7 +25,11 @@ LMS Bash Library Dictionary
   </tr>
   <tr>
     <td><a href="https://github.com/JayWheeler/lms-bash/wiki/lmsStartup">lmsStartup</a></td>
-    <td><center>Application initialization and command line processing</center></td>
+    <td>Application initialization and command line processing</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/JayWheeler/lms-bash/wiki/lmsStr">lmsStr</a></td>
+    <td>String Functions</td>
   </tr>
   <tr>
     <td>&nbsp;</td>
