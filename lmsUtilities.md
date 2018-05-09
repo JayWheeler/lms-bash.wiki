@@ -26,7 +26,7 @@ ____
 
   <li><a href="https://github.com/JayWheeler/lms-bash/wiki/lmsUtilWMList">lmsUtilWMList</a> - Returns an array of current windows and information.</li>
 
-  <li><a href="https://github.com/JayWheeler/lms-bash/wiki/lmsUtiltestLmsWMParse">lmsUtiltestLmsWMParse</a> - Parses window information record into an associative dynamic array.</li>
+  <li><a href="https://github.com/JayWheeler/lms-bash/wiki/lmsUtilWMParse">lmsUtilWMParse</a> - Parses window information record into an associative dynamic array.</li>
 
 </ul>  
 
