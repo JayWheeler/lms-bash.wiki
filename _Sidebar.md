@@ -14,5 +14,6 @@ ____
 - [lmsStartup](https://github.com/JayWheeler/lms-bash/wiki/lmsStartup)  
 - [lmsStr](https://github.com/JayWheeler/lms-bash/wiki/lmsStr)  
 - [lmsUId](https://github.com/JayWheeler/lms-bash/wiki/lmsUId)  
+- [lmsUtilities](https://github.com/JayWheeler/lms-bash/wiki/lmsUtilities)  
 
 ____  
