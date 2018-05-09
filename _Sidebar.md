@@ -4,7 +4,7 @@ ____
 [Version Tags](https://github.com/JayWheeler/lms-bash/wiki/VersionTags)  
 [GitHub Source](https://github.com/JayWheeler/lms-bash)  
 [Web Page](https://jaywheeler.github.io/lms-bash/)  
-____
+____  
 [Library Dictionary](https://github.com/JayWheeler/lms-bash/wiki/LibDict)  
 - [lmsCli](https://github.com/JayWheeler/lms-bash/wiki/lmsCli)  
 - [lmsCliNode](https://github.com/JayWheeler/lms-bash/wiki/lmsCliNode)  
@@ -12,5 +12,6 @@ ____
 - [lmsDynArray](https://github.com/JayWheeler/lms-bash/wiki/lmsDynArray)  
 - [lmsDynNode](https://github.com/JayWheeler/lms-bash/wiki/lmsDynNode)  
 - [lmsStartup](https://github.com/JayWheeler/lms-bash/wiki/lmsStartup)  
+- [lmsStr](https://github.com/JayWheeler/lms-bash/wiki/lmsStr)  
 
 ____  
